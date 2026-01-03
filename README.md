@@ -1,4 +1,3 @@
-# projects-showcase
 # 🚀 Projects Showcase – Pritam Rangari
 
 This repository contains an overview of my academic and personal projects.
