@@ -56,6 +56,7 @@ This repository contains an overview of my academic and personal projects, inclu
 
 ## 🌐 Portfolio
 🔗 https://pritamrangari.netlify.app
+🔗 https://pritamrangari.me
 
 ## 🧩 LeetCode Profile
 🔗 https://leetcode.com/u/pritamrangari/
